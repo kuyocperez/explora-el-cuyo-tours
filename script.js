@@ -15,7 +15,7 @@ const activities=[
 {title:"Wingfoil",category:"agua",image:"IMG-20261029-WA0052.jpg",price:"Consultar opciones",description:"Conoce esta modalidad de navegación con tabla, foil y ala de mano, impulsada por el viento.",facts:["Nivel y equipo por confirmar","Condiciones según viento","Consulta disponibilidad"],note:"Confirma proveedor, clases, equipo y disponibilidad. No se garantiza operación diaria."},
 {title:"Renta de cuatrimoto ATV",category:"rentas",image:"h10-atv-grupo.jpg",price:"$450 MXN por hora · referencia",description:"Muévete por El Cuyo con una cuatrimoto. Consulta rutas permitidas, duración y requisitos antes de conducir.",facts:["Tarifa por hora","Modelo y capacidad por confirmar","Sujeto a disponibilidad"],note:"Confirma depósito, edad mínima, combustible, seguro, ruta permitida y condiciones de uso."},
 {title:"Renta de carrito de golf",category:"rentas",image:"transporte_carrito_golf_rojo.webp",price:"$1,400 medio día · $2,200 día completo",description:"Una alternativa práctica para recorrer el pueblo y sus alrededores a tu propio ritmo.",facts:["Medio día o día completo","Capacidad por modelo","Sujeto a disponibilidad"],note:"Tarifas de referencia compartidas. Confirma horarios, depósito, capacidad y condiciones."},
-{title:"Renta de bicicleta",category:"rentas",image:"coloradas_holbox_letras_playa_bicicleta.webp",price:"$85 / hora · $310 / día",description:"Explora las calles tranquilas de El Cuyo y disfruta el destino a tu propio ritmo.",facts:["Por hora o día","Tipo de bicicleta por confirmar","Sujeto a disponibilidad"],note:"Confirma disponibilidad, depósito y condiciones de entrega."},
+{title:"Renta de bicicleta",category:"rentas",image:"https://images.pexels.com/photos/6920937/pexels-photo-6920937.jpeg",price:"$85 / hora · $310 / día",description:"Explora las calles tranquilas de El Cuyo y disfruta el destino a tu propio ritmo.",facts:["Por hora o día","Tipo de bicicleta por confirmar","Sujeto a disponibilidad"],note:"Confirma disponibilidad, depósito y condiciones de entrega."},
 {title:"Transporte privado",category:"servicios",image:"transporte_chofer_abre_puerta_auto.webp",price:"Consultar cotización",description:"Consulta opciones de transporte privado para organizar tus traslados desde o hacia El Cuyo.",facts:["Hasta 7 pasajeros · referencia","Origen y destino por confirmar","Servicio sujeto a agenda"],note:"La tarifa anterior de $3,600 MXN es solo una referencia. Confirma origen, destino, viaje redondo y precio vigente."},
 {title:"Hospedaje y estancias",category:"servicios",image:"hospedaje_recamara_vista_al_mar.webp",price:"Consultar opciones",description:"Pregunta por opciones de alojamiento para complementar tu visita a El Cuyo.",facts:["Opciones según fechas","Tarifas por propiedad","Disponibilidad por confirmar"],note:"La disponibilidad y las tarifas dependen de cada propiedad. Este sitio no confirma una reservación de hospedaje."},
 {title:"Masajes en la playa",category:"servicios",image:"masajes_playa_el_cuyo.webp",price:"Consultar",description:"Regálate un momento de descanso junto al mar con opciones de masaje bajo consulta.",facts:["Servicio sujeto a agenda","Lugar y duración por confirmar"],note:"Confirma proveedor, tarifa, horario y lugar."},
@@ -32,7 +32,7 @@ function render(){
  items.forEach(item=>{
   const card=document.createElement("article");card.className="experience-card";
   const photo=document.createElement("div");photo.className="card-image";
-  const img=document.createElement("img");img.src=item.image;img.alt=item.title;img.loading="lazy";img.onerror=()=>{photo.style.display="none";};
+  const img=document.createElement("img");img.src=item.image;img.alt=item.title+(item.image.startsWith("http")?" (imagen ilustrativa)":"");img.loading="lazy";img.onerror=()=>{photo.style.display="none";};
   const tag=document.createElement("span");tag.className="card-tag";tag.textContent=labels[item.category]||"EXPERIENCIA";
   photo.append(img,tag);
   const body=document.createElement("div");body.className="card-content";
@@ -46,7 +46,7 @@ function render(){
  });
 }
 function openDetails(item){
- const modal=document.getElementById("detailModal");document.getElementById("detailImage").src=item.image;document.getElementById("detailImage").alt=item.title;
+ const modal=document.getElementById("detailModal");document.getElementById("detailImage").src=item.image;document.getElementById("detailImage").alt=item.title+(item.image.startsWith("http")?" (imagen ilustrativa)":"");
  document.getElementById("detailCategory").textContent=labels[item.category]||"EXPERIENCIA";document.getElementById("detailTitle").textContent=item.title;document.getElementById("detailDescription").textContent=item.description;document.getElementById("detailPrice").textContent=item.price;document.getElementById("detailNote").textContent=item.note;
  const facts=document.getElementById("detailFacts");facts.innerHTML="";item.facts.forEach(f=>{const s=document.createElement("span");s.textContent=f;facts.append(s);});
  document.getElementById("detailWhatsapp").href=waLink(item.title);const pageLink=document.getElementById("detailPage");pageLink.hidden=!item.page;if(item.page)pageLink.href=item.page;modal.classList.add("open");modal.setAttribute("aria-hidden","false");document.body.style.overflow="hidden";
