@@ -1,29 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://exploraelcuyotours.com/</loc>
-    <lastmod>2026-12-07</lastmod>
-  </url>
-  <url>
-    <loc>https://exploraelcuyotours.com/tours/ria-lagartos-bano-maya.html</loc>
-    <lastmod>2026-11-06</lastmod>
-  </url>
-  <url>
-    <loc>https://exploraelcuyotours.com/tours/holbox-yalahau-punta-mosquito.html</loc>
-    <lastmod>2026-11-06</lastmod>
-  </url>
-  <url>
-    <loc>https://exploraelcuyotours.com/tours/las-coloradas-en-lancha.html</loc>
-    <lastmod>2026-12-07</lastmod>
-  </url>
-  <url>
-    <loc>https://exploraelcuyotours.com/tours/pesca-en-el-cuyo.html</loc>
-    <lastmod>2026-11-06</lastmod>
-  </url>
-  <url>
-    <loc>https://exploraelcuyotours.com/tours/las-coloradas-cuatrimotos.html</loc>
-    <lastmod>2026-11-06</lastmod>
-  </url>
+  <url><loc>https://exploraelcuyotours.com/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://exploraelcuyotours.com/links/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://exploraelcuyotours.com/las-coloradas-desde-el-cuyo.html</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://exploraelcuyotours.com/servicios/transporte-privado-el-cuyo.html</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://exploraelcuyotours.com/servicios/tours-chichen-itza-valladolid-cenotes.html</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://exploraelcuyotours.com/servicios/rentas-vacacionales-el-cuyo.html</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://exploraelcuyotours.com/tours/ria-lagartos-bano-maya.html</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://exploraelcuyotours.com/tours/holbox-yalahau-punta-mosquito.html</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://exploraelcuyotours.com/tours/las-coloradas-en-lancha.html</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://exploraelcuyotours.com/tours/pesca-en-el-cuyo.html</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://exploraelcuyotours.com/tours/las-coloradas-cuatrimotos.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://exploraelcuyotours.com/tours/punta-caracol-en-lancha.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://exploraelcuyotours.com/tours/kayak-san-manuel-uma.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://exploraelcuyotours.com/tours/paddle-board-el-cuyo.html</loc><lastmod>2026-12-07</lastmod></url>
