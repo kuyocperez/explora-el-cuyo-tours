@@ -68,3 +68,12 @@ document.getElementById("plannerForm").addEventListener("submit",e=>{e.preventDe
 document.getElementById("year").textContent=new Date().getFullYear();
 const dateInput=document.getElementById("planDate");const today=new Date();dateInput.min=new Date(today.getTime()-today.getTimezoneOffset()*60000).toISOString().slice(0,10);
 render();
+/* Aparición progresiva de la galería al desplazarse */
+(function(){
+ const items=document.querySelectorAll(".reveal");
+ if(!("IntersectionObserver" in window)){items.forEach(el=>el.classList.add("is-visible"));return;}
+ const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{
+  if(entry.isIntersecting){entry.target.classList.add("is-visible");observer.unobserve(entry.target);}
+ }),{threshold:.12});
+ items.forEach(el=>observer.observe(el));
+})();
